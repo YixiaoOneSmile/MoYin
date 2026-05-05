@@ -1,0 +1,10 @@
+.build/
+dist/
+supabase/.temp/
+*.xcworkspace/
+.DS_Store
+*.xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.env
+
+.venv/
